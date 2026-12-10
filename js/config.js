@@ -26,6 +26,7 @@ window.SITE = {
 
   // Only used if the sheet can't be loaded and nothing is saved in the visitor's browser.
   fallbackGigs: [
+    { date: "2027-01-10", venue: "Hotel Metro", lineup: "CJ Jorts Porter, PANDEMONIUM, projector.", tickets: "https://events.humanitix.com/lucy-in-the-adl-music-scene-presents-cj-jorts-porter-projector-and-pandemonium" },
     { date: "2026-12-16", venue: "The Ed Castle", lineup: "Aphy-Hyde, COVE, projector.", free: true },
     { date: "2026-11-18", venue: "The Ed Castle", lineup: "Zara Chantelle, Dana Oberdan, projector.", free: true },
     { date: "2026-11-21", venue: "The Exeter", lineup: "CJ Jorts Porter, Ledfly, projector. ", free: true },
