@@ -1,120 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="theme-color" content="#14100c" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>projector. | indie but loud, Adelaide</title>
-  <link rel="icon" type="image/x-icon" href="/images/favicon.png">
-  <meta name="description" content="projector. are an indie band from Adelaide, SA. Debut single Riddles out 23 October 2026." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="projector." />
-  <meta property="og:description" content="indie but loud // Adelaide. Debut single Riddles out 23 October." />
-  <meta property="og:image" content="https://projector.band/images/og-image.jpg" />
-  <meta property="og:url" content="https://projector.band/" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="css/style.css?v=1" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>projector.</title>
+  <meta name="description" content="projector. indie but loud, Adelaide. Gigs and links.">
+  <meta property="og:title" content="projector.">
+  <meta property="og:description" content="indie but loud // Adelaide">
+  <meta property="og:image" content="https://projector.band/images/og-image.jpg">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <nav>
-    <a href="/" class="nav-logo">projector.</a>
-    <ul class="nav-links">
-      <li><a href="/" class="active">Home</a></li>
-      <li><a href="/gigs">Gigs</a></li>
-    </ul>
-    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
-  </nav>
-
-  <main>
-    <section class="hero">
-      <div class="hero-photo">
-        <img src="images/band-park.jpg" alt="projector. standing in a park at dusk" />
-        <div class="hero-content">
-          <div class="hero-spacer-top"></div>
-          <div class="hero-title"><h1>projector.</h1></div>
-          <div class="hero-spacer-mid"></div>
-          <div class="hero-bottom">
-            <p class="tagline">indie but loud // Adelaide, Australia</p>
-            <div class="hero-links">
-              <a data-riddles-btn="hero" class="btn" href="#riddles">Riddles</a>
-              <a href="/gigs" class="btn btn-outline">See Gigs</a>
-              <a href="https://www.instagram.com/projector.band" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
-              <a href="https://open.spotify.com/artist/3b2MEXgLdTXsAf1ol0dbLc" target="_blank" rel="noopener" class="btn btn-outline">Spotify</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- RIDDLES: the button and date update themselves from the sheet -->
-    <section class="riddles" id="riddles">
-      <div class="riddles-inner">
-        <div class="riddles-cover">
-          <img src="images/riddles-cover.jpg" alt="Riddles cover art: two abandoned projectors floating in still water" />
-        </div>
-        <div class="riddles-text">
-          <p class="eyebrow" id="riddles-eyebrow">our debut single</p>
-          <h2 class="riddles-title">Riddles</h2>
-          <a data-riddles-btn="block" class="btn btn-big" hidden>Pre-save Riddles</a>
-          <p id="riddles-soon" class="soon" hidden>pre-save link coming soon</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2 class="eyebrow-h">Upcoming gigs</h2>
-      <div id="gig-preview"><p class="loading">Loading gigs...</p></div>
-      <a href="/gigs" class="btn">All Gigs</a>
-    </section>
-
-    <section class="section about" id="about">
-      <div class="about-grid">
-        <img id="about-photo" class="about-photo" alt="projector." hidden />
-        <div>
-          <h2 class="section-title">about</h2>
-          <!-- Swap this for the bio from the EPK whenever you like -->
-          <p>projector. was formed in the northern suburbs of Adelaide in April 2026 by four mates with one thing in common: a love of rock music. The band's sound is versatile: an eclectic blend of indie rock, classic rock, alternative, and synth pop.</p>
-          <p>With an audience and fan-focused philosophy, they endeavour to write crowd-pleasers that involve the audience just as much as themselves as artists.</p>
-          <p><a class="text-link" href="mailto:projectorbandadl@gmail.com">projectorbandadl@gmail.com</a></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- hidden until you add your Buttondown username in js/config.js -->
-    <section class="signup" id="signup">
-      <div class="signup-inner">
-        <h2 class="section-title">stay in the loop</h2>
-        <p>New music and shows, a few emails a year. No spam.</p>
-        <form id="signup-form" method="post" class="signup-form">
-          <label class="sr-only" for="signup-email">Email address</label>
-          <input id="signup-email" type="email" name="email" placeholder="you@email.com" required />
-          <button type="submit" class="btn">Sign up</button>
-        </form>
-      </div>
-    </section>
-
-    <section class="section" id="photos">
-      <h2 class="section-title">photos</h2>
-      <div id="gallery-grid" class="gallery"></div>
-    </section>
-  </main>
-
+ 
+  <h1>projector.</h1>
+  <p class="tag">indie but loud // Adelaide</p>
+  <p class="bio">projector. are four mates from Adelaide's northern suburbs, playing a mix of indie rock, classic rock, alternative and synth pop.</p>
+ 
+  <!--
+    ANNOUNCEMENT
+    change the words and the link, that's it.
+    delete this whole <a> block to hide it.
+  -->
+  <a class="news" href="https://www.youtube.com/watch?v=EXuVrnRY2DY">
+    <b>Riddles music video out now.</b>
+    Watch it on YouTube
+  </a>
+ 
+  <img class="photo" src="images/band-park.jpg" alt="projector. standing in a park at dusk">
+ 
+  <ul class="links">
+    <li><a href="https://www.youtube.com/@projector-adl">YouTube</a></li>
+    <li><a href="https://open.spotify.com/artist/3b2MEXgLdTXsAf1ol0dbLc">Spotify</a></li>
+    <li><a href="https://www.instagram.com/projector.band">Instagram</a></li>
+    <li><a href="https://tiktok.com/@projector.aus">TikTok</a></li>
+    <li><a href="https://www.facebook.com/projectoraus/">Facebook</a></li>
+    <li><a href="https://www.abc.net.au/triplejunearthed/artist/projector">Triple J Unearthed</a></li>
+  </ul>
+ 
+  <h2>gigs.</h2>
+  <ul id="upcoming"></ul>
+ 
+  <details>
+    <summary>past gigs.</summary>
+    <ul id="past"></ul>
+  </details>
+ 
+  <!--
+    ADD A GIG
+    copy a block, set the date as yyyy-mm-dd, fill in the rest.
+    order doesn't matter, the script at the bottom sorts them,
+    and past gigs move into "past gigs" by themselves.
+    write projector. in lowercase in the lineup.
+    ticket link: <a href="...">Tickets</a>    free gig: <em>Free</em>
+  -->
+  <ul id="all-gigs" hidden>
+    <li data-date="2027-01-16">
+      <b>Rhino Room</b>
+      <small>Adelaide Amplified Fundraiser</small>
+      <a href="https://events.humanitix.com/adelaideamplified/tickets">Tickets</a>
+    </li>
+    <li data-date="2027-01-10">
+      <b>Hotel Metro</b>
+      <small>CJ Jorts Porter, PANDEMONIUM, projector.</small>
+      <a href="https://events.humanitix.com/lucy-in-the-adl-music-scene-presents-cj-jorts-porter-projector-and-pandemonium">Tickets</a>
+    </li>
+    <li data-date="2026-12-16">
+      <b>The Ed Castle</b>
+      <small>Aphy-Hyde, COVE, projector.</small>
+      <em>Free</em>
+    </li>
+    <li data-date="2026-11-28">
+      <b>Hotel Metro</b>
+      <small>Will Everest &amp; The Mighty Acid Cat Band, TempL, projector.</small>
+      <em>Free</em>
+    </li>
+    <li data-date="2026-11-21">
+      <b>The Exeter</b>
+      <small>CJ Jorts Porter, Ledfly, projector.</small>
+      <em>Free</em>
+    </li>
+    <li data-date="2026-11-18">
+      <b>The Ed Castle</b>
+      <small>Zara Chantelle, Dana Oberdan, projector.</small>
+      <em>Free</em>
+    </li>
+    <li data-date="2026-11-06">
+      <b>Lowlife Bar</b>
+      <small>Empty Heads, Tartarus, projector.</small>
+      <a href="https://events.humanitix.com/projector-empty-heads-and-tartarus-at-lowlife-basement-bar">Tickets</a>
+    </li>
+    <li data-date="2026-10-24">
+      <b>The Exeter</b>
+      <small>Halloween Show // Shopkeeper, Soul Keepers, projector.</small>
+      <em>Free</em>
+    </li>
+    <li data-date="2026-10-23">
+      <b>Grace Emily Hotel</b>
+      <small>Riddles Single Launch // COVE, South Coast, projector.</small>
+      <em>Free</em>
+    </li>
+    <li data-date="2026-10-03">
+      <b>The Ed Castle</b>
+      <small>Wasting Time Single Launch // barrelhead, Liquid Mercury, projector.</small>
+      <a href="https://moshtix.com.au/v2/event/barrelhead-wasting-time-single-launch/200093">Tickets</a>
+    </li>
+    <li data-date="2026-09-16">
+      <b>The Ed Castle</b>
+      <small>The Stubbies, COVE, Jaded Earth, projector.</small>
+    </li>
+    <li data-date="2026-08-22">
+      <b>Rhino Room</b>
+      <small>Shopkeeper, The Empty Heads, projector.</small>
+    </li>
+    <li data-date="2026-08-07">
+      <b>The Gov Upstairs</b>
+      <small>Sunday, Rusthaven, bluehour, projector.</small>
+    </li>
+    <li data-date="2026-07-24">
+      <b>The Gov Upstairs</b>
+      <small>Sugar Tongue, Sunday, The Stubbies, projector.</small>
+    </li>
+    <li data-date="2026-05-29">
+      <b>The Gov Upstairs</b>
+      <small>Space Coyote, Carr Accident, Shopkeeper, projector.</small>
+    </li>
+    <li data-date="2026-05-21">
+      <b>Lowlife Bar</b>
+      <small>Debut Gig // bluehour, Goldfish, projector.</small>
+    </li>
+  </ul>
+ 
   <footer>
-    <p class="socials">
-      <a href="https://www.instagram.com/projector.band" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://tiktok.com/@projector.aus" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.facebook.com/projectoraus/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.abc.net.au/triplejunearthed/artist/projector" target="_blank" rel="noopener">Triple J</a>
-      <a id="footer-spotify" href="https://open.spotify.com/artist/3b2MEXgLdTXsAf1ol0dbLc" target="_blank" rel="noopener">Spotify</a>
-    </p>
-    <p>© <span id="year">2026</span> projector. Adelaide, SA.</p>
-    <p>All photos by <a href="https://www.instagram.com/orlandoprimaro/" target="_blank" rel="noopener noreferrer">Orlando Primaro</a></p>
-    <p><a href="mailto:projectorbandadl@gmail.com">projectorbandadl@gmail.com</a></p>
+    <a href="mailto:projectorbandadl@gmail.com">projectorbandadl@gmail.com</a><br>
+    Photos by <a href="https://www.instagram.com/orlandoprimaro/">Orlando Primaro</a>
   </footer>
-
-  <script src="js/config.js?v=1"></script>
-  <script src="js/main.js?v=1"></script>
-  <script src="js/gigs.js?v=1"></script>
+ 
+  <script>
+    // sorts the gigs above into upcoming + past and writes the dates
+    // (a gig stays in upcoming until the morning after, so late nights are fine)
+    var today = new Date().toISOString().slice(0, 10);
+    var gigs = Array.from(document.querySelectorAll('#all-gigs li'));
+    gigs.sort(function (a, b) { return a.dataset.date.localeCompare(b.dataset.date); });
+ 
+    gigs.forEach(function (li) {
+      var d = new Date(li.dataset.date).toLocaleDateString('en-AU', {
+        weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
+      });
+      li.insertAdjacentHTML('afterbegin', '<span>' + d + '</span>');
+      if (li.dataset.date >= today) document.getElementById('upcoming').append(li);
+      else document.getElementById('past').prepend(li);
+    });
+ 
+    if (!document.getElementById('upcoming').children.length) {
+      document.getElementById('upcoming').innerHTML = '<li>Nothing announced yet. Check back soon.</li>';
+    }
+  </script>
+ 
 </body>
 </html>
+ 
