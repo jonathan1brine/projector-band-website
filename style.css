@@ -1,0 +1,84 @@
+body {
+  background: #1B1611;
+  color: #F2E8D6;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+a { color: inherit; }
+ul { list-style: none; padding: 0; margin: 0 0 48px; }
+
+/* the big stretched titles, like the riddles card. these are the only lowercase bits */
+h1, h2, summary {
+  font-family: Anton, Impact, sans-serif;
+  font-weight: normal;
+  color: #FF7A45;
+  line-height: 1;
+  text-transform: lowercase;
+}
+h1 { font-size: clamp(4rem, 19vw, 9rem); margin: 0; }
+h2 { font-size: 3.5rem; margin: 56px 0 16px; }
+
+.tag { font-weight: bold; margin: 10px 0 8px; }
+.bio { max-width: 52ch; margin: 0 0 32px; }
+
+/* announcement */
+.news {
+  display: block;
+  background: #FF7A45;
+  color: #1B1611;
+  padding: 18px;
+  margin-bottom: 32px;
+  text-decoration: none;
+}
+.news b {
+  display: block;
+  font-family: Anton, Impact, sans-serif;
+  font-weight: normal;
+  font-size: 2.2rem;
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+.news:hover { background: #BE4E29; }
+
+.photo { display: block; width: 100%; margin-bottom: 32px; }
+
+/* links */
+.links a {
+  display: block;
+  border: 2px solid #FF7A45;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.links a:hover { background: #FF7A45; color: #1B1611; }
+
+/* gigs */
+#upcoming li, #past li { border-top: 1px solid #5a4a3c; padding: 18px 0; }
+#past li { opacity: 0.65; }
+li span { display: block; color: #FF7A45; font-weight: bold; font-size: 0.95rem; }
+li b { display: block; font-size: 1.25rem; margin: 2px 0; }
+li small { display: block; font-size: 1rem; color: #cfc2ab; margin-bottom: 10px; }
+li em, li a {
+  display: inline-block;
+  font-style: normal;
+  font-size: 0.9rem;
+  border: 1px solid #FF7A45;
+  padding: 3px 10px;
+  margin-right: 8px;
+  text-decoration: none;
+}
+li a:hover { background: #FF7A45; color: #1B1611; }
+
+/* past gigs dropdown */
+summary { font-size: 3.5rem; cursor: pointer; margin-bottom: 16px; }
+summary::marker { font-size: 1.5rem; }
+details { margin-bottom: 48px; }
+details ul { margin-bottom: 0; }
+
+footer { font-size: 0.95rem; }
